@@ -16,4 +16,4 @@ An app that allows you to search the apps & their details on the App Store via y
 i18n
 
 ## Note
-Code w/ AIDE based on love by GDSR.❤️
+Code w/ AIDE based on love by Olich.❤️
